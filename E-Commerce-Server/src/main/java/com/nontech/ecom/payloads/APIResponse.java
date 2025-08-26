@@ -19,6 +19,4 @@ import java.util.List;
 public class APIResponse {
     private String message;
     private Boolean status;
-
-
 }

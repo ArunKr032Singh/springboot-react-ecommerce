@@ -5,7 +5,7 @@
  * Project Name: Embark-X
  */
 
-package com.nontech.ecom.payloads;
+package com.nontech.ecom.payloads.dtos;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

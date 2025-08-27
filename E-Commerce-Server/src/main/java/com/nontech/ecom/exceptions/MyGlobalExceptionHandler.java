@@ -7,7 +7,7 @@
 
 package com.nontech.ecom.exceptions;
 
-import com.nontech.ecom.payloads.APIResponse;
+import com.nontech.ecom.payloads.response.APIResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;

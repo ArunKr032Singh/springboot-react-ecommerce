@@ -7,8 +7,8 @@
 
 package com.nontech.ecom.services;
 
-import com.nontech.ecom.payloads.ProductDTO;
-import com.nontech.ecom.payloads.ProductResponse;
+import com.nontech.ecom.payloads.dtos.ProductDTO;
+import com.nontech.ecom.payloads.response.ProductResponse;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.io.IOException;

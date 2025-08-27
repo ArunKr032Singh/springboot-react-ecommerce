@@ -5,13 +5,11 @@
  * Project Name:Embark-X
  */
 
-package com.nontech.ecom.payloads;
+package com.nontech.ecom.payloads.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-
-import java.util.List;
 
 @Data
 @NoArgsConstructor

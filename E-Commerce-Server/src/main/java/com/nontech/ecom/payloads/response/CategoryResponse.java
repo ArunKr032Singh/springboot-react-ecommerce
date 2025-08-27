@@ -5,8 +5,9 @@
  * Project Name:Embark-X
  */
 
-package com.nontech.ecom.payloads;
+package com.nontech.ecom.payloads.response;
 
+import com.nontech.ecom.payloads.dtos.CategoryDTO;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

@@ -8,8 +8,8 @@
 package com.nontech.ecom.controller;
 
 import com.nontech.ecom.config.AppConstants;
-import com.nontech.ecom.payloads.ProductDTO;
-import com.nontech.ecom.payloads.ProductResponse;
+import com.nontech.ecom.payloads.dtos.ProductDTO;
+import com.nontech.ecom.payloads.response.ProductResponse;
 import com.nontech.ecom.services.ProductService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

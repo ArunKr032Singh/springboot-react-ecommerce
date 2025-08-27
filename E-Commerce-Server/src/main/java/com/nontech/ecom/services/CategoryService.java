@@ -1,10 +1,7 @@
 package com.nontech.ecom.services;
 
-import com.nontech.ecom.models.Category;
-import com.nontech.ecom.payloads.CategoryDTO;
-import com.nontech.ecom.payloads.CategoryResponse;
-
-import java.util.List;
+import com.nontech.ecom.payloads.dtos.CategoryDTO;
+import com.nontech.ecom.payloads.response.CategoryResponse;
 
 public interface CategoryService {
 
